@@ -1,0 +1,36 @@
+{
+  "plan_id": "SRC-20261129-20PCS",
+  "date": "2026-11-29",
+  "items": [
+    {
+      "order_id": "ORD-GTV-01",
+      "category": "google_tv",
+      "target_qty": 7,
+      "order_status": "pending",
+      "payment_status": "pending",
+      "payment_ref": null,
+      "selected_source": "My One",
+      "notes": "Primary dealer line batch"
+    },
+    {
+      "order_id": "ORD-REF-01",
+      "category": "refrigerator",
+      "target_qty": 7,
+      "order_status": "pending",
+      "payment_status": "pending",
+      "payment_ref": null,
+      "selected_source": "My One",
+      "notes": "Primary dealer line batch"
+    },
+    {
+      "order_id": "ORD-SMP-01",
+      "category": "smartphone",
+      "target_qty": 6,
+      "order_status": "pending",
+      "payment_status": "pending",
+      "payment_ref": null,
+      "selected_source": "Pickaboo",
+      "notes": "Online platform batch"
+    }
+  ]
+}
